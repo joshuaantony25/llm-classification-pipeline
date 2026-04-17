@@ -1,0 +1,30 @@
+id,text,classification
+evt_001,Transfer of 500 AAPL tokens from wallet 0x123 to 0x456,
+evt_002,Issuance of 1000 new TSLA tokens to primary wallet,
+evt_003,DVP settlement for fixed income position completed,
+evt_004,Dividend distribution for MSFT token holders Q4 2024,
+evt_005,Transaction failed due to insufficient wallet balance,
+evt_006,Canton blockchain token transfer between custodian wallets,
+evt_007,New equity token minted for Nasdaq listed security,
+evt_008,Atomic swap settlement rejected by counterparty,
+evt_009,Corporate merger action triggered for acquired company tokens,
+evt_010,Partial fill on token transfer due to liquidity constraints,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

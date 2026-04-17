@@ -1,0 +1,9 @@
+text,label,source,id,timestamp
+Transfer of 500 AAPL tokens from wallet 0x123 to 0x456,TRANSFER,fallback,evt_001,2026-04-17T00:49:04.851472
+Issuance of 1000 new TSLA tokens to primary wallet,ISSUANCE,fallback,evt_002,2026-04-17T00:49:08.546617
+DVP settlement for fixed income position completed,SETTLEMENT,fallback,evt_003,2026-04-17T00:49:13.391869
+Dividend distribution for MSFT token holders Q4 2024,CORPORATE_ACTION,fallback,evt_004,2026-04-17T00:49:16.816804
+Transaction failed due to insufficient wallet balance,FAILED_TRANSACTION,fallback,evt_005,2026-04-17T00:49:20.461263
+Canton blockchain token transfer between custodian wallets,TRANSFER,fallback,evt_006,2026-04-17T00:49:23.857308
+New equity token minted for Nasdaq listed security,ISSUANCE,fallback,evt_007,2026-04-17T00:49:27.270133
+Atomic swap settlement rejected by counterparty,SETTLEMENT,fallback,evt_008,2026-04-17T00:49:30.683045
