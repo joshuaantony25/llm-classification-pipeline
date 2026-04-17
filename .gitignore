@@ -6,3 +6,4 @@ mlruns/
 mlflow.db
 results_*.csv
 *.egg-info/
+.env
